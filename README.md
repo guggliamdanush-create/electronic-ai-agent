@@ -12,3 +12,5 @@ Open http://127.0.0.1:8000, choose Catalog mode, then Use local Qwen. Submit a s
 The hosted edition searches a eight-device catalog. Illustrations are bundled. Product links open saved source pages and reference prices are snapshots. Live shopping search is a future adapter. See docs/ for all eight project phases.
 
 To reuse this work in GitHub, copy this folder into a feature branch of your project, review git diff and commit it. No API keys are needed.
+
+so to run this in the file .env you should paste your own serapi key you can get it from google after that only the project can run
